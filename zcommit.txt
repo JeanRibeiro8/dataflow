@@ -2,5 +2,5 @@
 git init
 
 git add .
-git commit -m "new"
+git commit -m "csv-data-import"
 git push
